@@ -1,23 +1,23 @@
 date,district,status,confidence,models_agree,reason,rains_active,sat_obs_last10_mm,fc_next7_mm,fc_week2_mm,fc_spread_mm,sample_points,fc_rain_prob_7d_%,fc_dryspell_days,ens_dryspell_prob,clim_risk_thisweek_%,plant_by,lat,lon
-2026-11-29,Agago,RED,LOW,3/4 models wet,season ended (past cessation),no,6.4,9.0,14.4,8.8,4,27,5,0.78,44,24 Sep,2.865,33.302
-2026-11-29,Otuke,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,7.2,5.3,17.8,1.1,4,25,5,0.8,33,15 Oct,2.504,33.335
-2026-11-29,Kitgum,RED,HIGH,1/4 models wet,past plant-by deadline; too little season left,no,9.8,14.3,16.3,14.1,4,30,5,0.47,38,15 Oct,3.294,33.086
-2026-11-29,Pader,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,6.4,9.1,15.7,5.9,4,28,5,0.55,34,15 Oct,2.891,32.932
-2026-11-29,Alebtong,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,7.2,11.5,14.8,10.2,4,25,5,0.75,38,15 Oct,2.327,33.141
-2026-11-29,Lira,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,7.2,14.0,17.0,4.5,4,28,5,0.68,35,15 Oct,2.419,32.882
-2026-11-29,Kole,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,12.8,14.8,20.4,6.5,4,28,5,0.68,40,15 Oct,2.358,32.705
-2026-11-29,Oyam,RED,LOW,3/4 models wet,past plant-by deadline; too little season left,no,12.8,14.1,19.2,7.8,4,38,4,0.57,33,15 Oct,2.439,32.501
-2026-11-29,Apac,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,no,17.0,19.8,29.9,8.5,4,37,4,0.6,38,15 Oct,2.127,32.574
-2026-11-29,Gulu,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,13.8,18.0,17.9,11.9,4,38,5,0.33,40,15 Oct,2.91,32.378
-2026-11-29,Omoro,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,no,12.8,15.2,16.2,13.8,4,33,4,0.42,44,15 Oct,2.676,32.637
-2026-11-29,Nwoya,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,15.6,24.4,21.9,13.9,4,43,4,0.33,33,15 Oct,2.635,31.989
-2026-11-29,Amuru,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,14.9,19.0,23.9,12.5,4,39,5,0.23,36,15 Oct,2.989,32.016
-2026-11-29,Lamwo,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,19.6,22.6,16.5,17.3,4,38,4,0.25,34,15 Oct,3.501,32.736
-2026-11-29,Amolatar,RED,LOW,3/4 models wet,season ended (past cessation),yes,23.5,13.2,34.9,2.6,4,37,4,0.5,37,01 Oct,1.702,32.816
-2026-11-29,Kalaki,RED,HIGH,1/4 models wet,season ended (past cessation),no,17.4,14.8,14.3,8.5,4,29,4,0.7,45,24 Sep,1.896,33.4
-2026-11-29,Amuria,RED,LOW,1/4 models wet,season ended (past cessation),no,17.4,17.8,15.0,0.0,4,25,4,0.78,47,24 Sep,2.038,33.398
-2026-11-29,Kaberamaido,RED,MED,2/4 models wet,season ended (past cessation),yes,23.5,10.9,25.7,3.3,4,37,4,0.65,40,01 Oct,1.747,33.13
-2026-11-29,Kagadi,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,yes,44.2,25.1,30.4,9.7,3,24,4,0.03,10,22 Oct,1.019,30.841
-2026-11-29,Dokolo,RED,HIGH,3/4 models wet,season ended (past cessation),no,17.4,16.5,20.1,8.7,4,35,4,0.6,44,01 Oct,1.912,33.0
-2026-11-29,Kwania,RED,HIGH,3/4 models wet,season ended (past cessation),no,17.0,21.3,20.2,0.0,4,35,4,0.62,44,01 Oct,1.974,32.796
-2026-11-29,Kyenjojo,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,yes,44.2,21.6,20.2,0.0,3,44,3,0.03,10,15 Oct,0.797,30.691
+2026-11-30,Agago,RED,MED,2/4 models wet,season ended (past cessation) · rain varies ~20.4mm across the district — check local sites,no,3.2,28.9,2.9,20.4,4,39,6,0.93,44,24 Sep,2.865,33.302
+2026-11-30,Otuke,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,4.3,33.7,3.7,13.0,4,41,4,0.9,33,15 Oct,2.504,33.335
+2026-11-30,Kitgum,RED,MED,2/4 models wet,past plant-by deadline; too little season left · rain varies ~20.0mm across the district — check local sites,no,5.5,29.3,4.5,20.0,4,43,7,0.57,38,15 Oct,3.294,33.086
+2026-11-30,Pader,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,3.2,36.0,4.1,11.1,4,45,7,0.65,34,15 Oct,2.891,32.932
+2026-11-30,Alebtong,RED,LOW,1/4 models wet,past plant-by deadline; too little season left,no,4.3,27.4,4.4,19.1,4,41,4,0.88,38,15 Oct,2.327,33.141
+2026-11-30,Lira,RED,MED,2/4 models wet,past plant-by deadline; too little season left · rain varies ~25.4mm across the district — check local sites,no,4.3,39.6,5.0,25.4,4,43,4,0.82,35,15 Oct,2.419,32.882
+2026-11-30,Kole,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,8.7,44.6,8.4,17.7,4,43,4,0.8,40,15 Oct,2.358,32.705
+2026-11-30,Oyam,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,8.7,46.6,11.2,15.8,4,48,3,0.65,33,15 Oct,2.439,32.501
+2026-11-30,Apac,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,no,14.2,35.2,16.6,10.5,4,52,3,0.7,38,15 Oct,2.127,32.574
+2026-11-30,Gulu,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,no,8.1,37.9,5.5,6.2,4,50,3,0.47,40,15 Oct,2.91,32.378
+2026-11-30,Omoro,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,8.7,42.4,8.8,10.5,4,49,4,0.65,44,15 Oct,2.676,32.637
+2026-11-30,Nwoya,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,no,11.3,41.5,13.0,9.5,4,55,3,0.53,33,15 Oct,2.635,31.989
+2026-11-30,Amuru,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left · rain varies ~20.4mm across the district — check local sites,no,10.3,39.7,10.2,20.4,4,55,3,0.28,36,15 Oct,2.989,32.016
+2026-11-30,Lamwo,RED,MED,2/4 models wet,past plant-by deadline; too little season left,no,13.3,31.0,5.0,17.3,4,54,4,0.33,34,15 Oct,3.501,32.736
+2026-11-30,Amolatar,RED,MED,2/4 models wet,season ended (past cessation),yes,20.5,31.4,19.4,0.6,4,55,3,0.62,37,01 Oct,1.702,32.816
+2026-11-30,Kalaki,RED,MED,2/4 models wet,season ended (past cessation),no,13.6,20.0,6.4,2.4,4,47,4,0.82,45,24 Sep,1.896,33.4
+2026-11-30,Amuria,RED,LOW,1/4 models wet,season ended (past cessation),no,13.6,20.1,5.6,0.0,4,45,4,0.9,47,24 Sep,2.038,33.398
+2026-11-30,Kaberamaido,RED,MED,2/4 models wet,season ended (past cessation),yes,20.5,25.0,13.2,12.5,4,55,3,0.7,40,01 Oct,1.747,33.13
+2026-11-30,Kagadi,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,yes,40.4,30.7,31.7,1.4,3,45,3,0.0,10,22 Oct,1.019,30.841
+2026-11-30,Dokolo,RED,MED,2/4 models wet,season ended (past cessation),no,13.6,27.9,10.2,6.1,4,52,3,0.68,44,01 Oct,1.912,33.0
+2026-11-30,Kwania,RED,MED,2/4 models wet,season ended (past cessation),no,14.2,30.1,8.0,0.0,4,52,3,0.65,44,01 Oct,1.974,32.796
+2026-11-30,Kyenjojo,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,yes,40.4,40.3,24.8,0.0,3,61,3,0.0,10,15 Oct,0.797,30.691
