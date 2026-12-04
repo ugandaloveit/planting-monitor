@@ -3603,3 +3603,25 @@ date,district,status,confidence,models_agree,reason,rains_active,sat_obs_last10_
 2026-12-03,Dokolo,RED,MED,2/4 models wet,season ended (past cessation) · rain varies ~20.9mm across the district — check local sites,no,8.9,21.6,0.5,20.9,4,62,8,0.05,54,01 Oct,1.912,33.0
 2026-12-03,Kwania,RED,MED,2/4 models wet,season ended (past cessation),no,10.2,36.3,0.2,0.0,4,62,8,0.03,58,01 Oct,1.974,32.796
 2026-12-03,Kyenjojo,RED,HIGH,4/4 models wet,season ended (past cessation),yes,36.2,27.0,6.4,0.0,3,74,4,0.0,28,15 Oct,0.797,30.691
+2026-12-04,Agago,RED,HIGH,1/4 models wet,season ended (past cessation),no,1.5,13.5,0.3,7.2,4,39,11,0.75,60,24 Sep,2.865,33.302
+2026-12-04,Otuke,RED,LOW,1/4 models wet,season ended (past cessation),no,1.6,15.0,0.4,4.2,4,45,11,0.62,50,15 Oct,2.504,33.335
+2026-12-04,Kitgum,RED,LOW,1/4 models wet,season ended (past cessation),no,3.7,16.3,0.1,9.7,4,46,11,0.65,70,15 Oct,3.294,33.086
+2026-12-04,Pader,RED,LOW,0/4 models wet,season ended (past cessation),no,1.5,16.4,0.2,8.0,4,44,11,0.57,63,15 Oct,2.891,32.932
+2026-12-04,Alebtong,RED,LOW,1/4 models wet,season ended (past cessation),no,1.6,20.9,2.7,13.6,4,45,11,0.53,55,15 Oct,2.327,33.141
+2026-12-04,Lira,RED,MED,2/4 models wet,season ended (past cessation),no,1.6,13.8,1.2,6.9,4,48,11,0.5,56,15 Oct,2.419,32.882
+2026-12-04,Kole,RED,MED,2/4 models wet,season ended (past cessation),no,3.7,14.7,0.3,3.2,4,48,11,0.4,56,15 Oct,2.358,32.705
+2026-12-04,Oyam,RED,HIGH,1/4 models wet,season ended (past cessation),no,3.7,13.6,0.3,5.5,4,49,10,0.3,53,15 Oct,2.439,32.501
+2026-12-04,Apac,RED,LOW,1/4 models wet,season ended (past cessation),no,7.0,24.6,2.0,14.6,4,49,9,0.28,54,15 Oct,2.127,32.574
+2026-12-04,Gulu,RED,LOW,1/4 models wet,season ended (past cessation),no,5.5,19.8,0.1,11.6,4,49,11,0.42,63,15 Oct,2.91,32.378
+2026-12-04,Omoro,RED,LOW,1/4 models wet,season ended (past cessation),no,3.7,15.0,0.2,9.5,4,49,11,0.35,60,15 Oct,2.676,32.637
+2026-12-04,Nwoya,RED,LOW,0/4 models wet,season ended (past cessation),no,5.2,16.3,0.3,7.6,4,53,10,0.28,56,15 Oct,2.635,31.989
+2026-12-04,Amuru,RED,LOW,1/4 models wet,season ended (past cessation),no,7.6,21.2,0.4,7.9,4,57,5,0.28,56,15 Oct,2.989,32.016
+2026-12-04,Lamwo,RED,HIGH,1/4 models wet,season ended (past cessation),no,11.6,13.4,0.3,9.9,4,58,10,0.45,53,15 Oct,3.501,32.736
+2026-12-04,Amolatar,RED,MED,2/4 models wet,season ended (past cessation),no,9.3,20.0,7.4,15.3,4,56,10,0.05,51,01 Oct,1.702,32.816
+2026-12-04,Kalaki,RED,LOW,1/4 models wet,season ended (past cessation),no,5.7,22.7,4.8,19.0,4,52,9,0.15,61,24 Sep,1.896,33.4
+2026-12-04,Amuria,RED,LOW,1/4 models wet,season ended (past cessation),no,5.7,31.3,2.8,0.0,4,52,5,0.47,65,24 Sep,2.038,33.398
+2026-12-04,Kaberamaido,RED,HIGH,1/4 models wet,season ended (past cessation),no,9.3,14.2,7.4,3.9,4,56,4,0.12,52,01 Oct,1.747,33.13
+2026-12-04,Kagadi,RED,HIGH,3/4 models wet,past plant-by deadline; too little season left,yes,35.0,28.7,3.9,3.4,3,69,5,0.0,32,22 Oct,1.019,30.841
+2026-12-04,Dokolo,RED,LOW,1/4 models wet,season ended (past cessation),no,5.7,15.1,5.5,12.9,4,55,10,0.17,54,01 Oct,1.912,33.0
+2026-12-04,Kwania,RED,MED,2/4 models wet,season ended (past cessation),no,7.0,23.4,4.4,0.0,4,55,10,0.23,58,01 Oct,1.974,32.796
+2026-12-04,Kyenjojo,RED,HIGH,3/4 models wet,season ended (past cessation),yes,35.0,28.0,4.4,0.0,3,68,6,0.0,28,15 Oct,0.797,30.691
