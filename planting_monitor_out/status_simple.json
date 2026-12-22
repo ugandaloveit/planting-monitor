@@ -9,133 +9,133 @@
     {
       "name": "Agago",
       "status": "HOLD",
-      "mm": 3.0,
+      "mm": 3.5,
       "plant_by": "2026-09-24"
     },
     {
       "name": "Otuke",
       "status": "HOLD",
-      "mm": 3.0,
+      "mm": 4.9,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Kitgum",
       "status": "HOLD",
-      "mm": 2.8,
+      "mm": 4.1,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Pader",
       "status": "HOLD",
-      "mm": 2.6,
+      "mm": 4.8,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Alebtong",
       "status": "HOLD",
-      "mm": 4.6,
+      "mm": 7.7,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Lira",
       "status": "HOLD",
-      "mm": 6.0,
+      "mm": 10.1,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Kole",
       "status": "HOLD",
-      "mm": 6.5,
+      "mm": 7.4,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Oyam",
       "status": "HOLD",
-      "mm": 8.6,
+      "mm": 7.6,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Apac",
       "status": "HOLD",
-      "mm": 12.3,
+      "mm": 10.7,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Gulu",
       "status": "HOLD",
-      "mm": 4.6,
+      "mm": 5.8,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Omoro",
       "status": "HOLD",
-      "mm": 3.4,
+      "mm": 6.9,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Nwoya",
       "status": "HOLD",
-      "mm": 6.5,
+      "mm": 6.9,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Amuru",
       "status": "HOLD",
-      "mm": 6.3,
+      "mm": 9.5,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Lamwo",
       "status": "HOLD",
-      "mm": 2.6,
+      "mm": 4.8,
       "plant_by": "2026-10-15"
     },
     {
       "name": "Amolatar",
       "status": "HOLD",
-      "mm": 14.4,
+      "mm": 13.0,
       "plant_by": "2026-10-01"
     },
     {
       "name": "Kalaki",
       "status": "HOLD",
-      "mm": 6.9,
+      "mm": 7.0,
       "plant_by": "2026-09-24"
     },
     {
       "name": "Amuria",
       "status": "HOLD",
-      "mm": 4.7,
+      "mm": 3.8,
       "plant_by": "2026-09-24"
     },
     {
       "name": "Kaberamaido",
       "status": "HOLD",
-      "mm": 11.9,
+      "mm": 12.7,
       "plant_by": "2026-10-01"
     },
     {
       "name": "Kagadi",
       "status": "HOLD",
-      "mm": 14.3,
+      "mm": 14.7,
       "plant_by": "2026-10-22"
     },
     {
       "name": "Dokolo",
       "status": "HOLD",
-      "mm": 11.2,
+      "mm": 13.9,
       "plant_by": "2026-10-01"
     },
     {
       "name": "Kwania",
       "status": "HOLD",
-      "mm": 10.6,
+      "mm": 13.0,
       "plant_by": "2026-10-01"
     },
     {
       "name": "Kyenjojo",
       "status": "HOLD",
-      "mm": 17.1,
+      "mm": 13.8,
       "plant_by": "2026-10-15"
     }
   ]
